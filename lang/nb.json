@@ -28,7 +28,7 @@
         "InvalidDownloadToken": "Ugyldig nedlastingstoken.",
         "LastScheduledTaskDate": "Siste planlagte oppgavedato",
         "LocationProviderDescription": "Denne stedsleverandøren bruker %1$sIP2Location%2$s BIN-database eller %3$sIP2Location.io%4$s Geolocation API-tjeneste for geolokaliseringsoppslag.",
-        "LocationProviderInstallDocs": "Vennligst gå til %1$sSystem &#8594; IP2Location%2$s for å konfigurere denne stedsleverandøren.",
+        "LocationProviderInstallDocs": "Gå til %1$sSystem → IP2Location%2$s for å konfigurere denne posisjonstilbyderen.",
         "LookupMode": "Oppslagsmodus",
         "LookupModeHasBeenSaved": "Oppslagsmodus er lagret.",
         "LookupModeWarning": "Velg en av oppslagsmodusene for å komme i gang.",
