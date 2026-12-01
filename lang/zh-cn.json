@@ -13,6 +13,7 @@
         "DownloadBinDatabase": "下载BIN数据库",
         "DownloadToken": "下载令牌",
         "DownloadTokenDescription": "登录 %1$sIP2Location LITE%2$s 或 %3$sIP2Location Commercial%4$s 网站后，您可以在“下载部分”获取下载令牌。",
+        "DownloadTokenIsRemoved": "下载令牌已移除。",
         "GeolocationAPIService": "IP2Location.io 地理定位 API 服务",
         "GeolocationAPIServiceDescription": "在 %1$shttps://www.ip2location.io/%2$s 注册以获取免费 API 密钥。每月 50,000 次免费查询",
         "GeolocationAPIServiceHasBeenSaved": "地理定位 API 服务已保存。",
