@@ -13,6 +13,7 @@
         "DownloadBinDatabase": "Κατεβάστε τη βάση δεδομένων BIN",
         "DownloadToken": "Λήψη Token",
         "DownloadTokenDescription": "Μπορείτε να λάβετε το διακριτικό λήψης στην \"Ενότητα λήψης\" αφού συνδεθείτε στον ιστότοπο %1$sIP2Location LITE%2$s ή %3$sIP2Location Commercial%4$s.",
+        "DownloadTokenIsRemoved": "Το τεκμήριο λήψης αφαιρέθηκε.",
         "GeolocationAPIService": "Υπηρεσία API Geolocation IP2Location.io",
         "GeolocationAPIServiceDescription": "Εγγραφείτε για να λάβετε δωρεάν κλειδί API στη διεύθυνση %1$shttps://www.ip2location.io/%2$s. 50.000 δωρεάν ερωτήματα κάθε μήνα",
         "GeolocationAPIServiceHasBeenSaved": "Το Geolocation API Service έχει αποθηκευτεί.",
