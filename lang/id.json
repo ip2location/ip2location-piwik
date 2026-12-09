@@ -13,6 +13,7 @@
         "DownloadBinDatabase": "Unduh Basis Data BIN",
         "DownloadToken": "Unduh Token",
         "DownloadTokenDescription": "Anda bisa mendapatkan token unduhan di \"Bagian Unduhan\" setelah masuk ke situs web %1$sIP2Location LITE%2$s atau %3$sIP2Location Komersial%4$s.",
+        "DownloadTokenIsRemoved": "Token unduhan telah dihapus.",
         "GeolocationAPIService": "Layanan API Geolokasi IP2Location.io",
         "GeolocationAPIServiceDescription": "Daftar untuk mendapatkan kunci API gratis di %1$shttps://www.ip2location.io/%2$s. 50.000 pertanyaan gratis setiap bulan",
         "GeolocationAPIServiceHasBeenSaved": "Layanan API Geolokasi telah disimpan.",
