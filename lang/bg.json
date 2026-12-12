@@ -13,6 +13,7 @@
         "DownloadBinDatabase": "Изтеглете BIN база данни",
         "DownloadToken": "Изтегляне на токен",
         "DownloadTokenDescription": "Можете да получите своя маркер за изтегляне в „Секция за изтегляне“, след като влезете в %1$sIP2Location LITE%2$s или %3$sIP2Location Commercial%4$s уебсайт.",
+        "DownloadTokenIsRemoved": "Токенът за изтегляне е премахнат.",
         "GeolocationAPIService": "IP2Location.io услуга API за геолокация",
         "GeolocationAPIServiceDescription": "Регистрирайте се, за да получите безплатен API ключ на %1$shttps://www.ip2location.io/%2$s. 50 000 безплатни заявки всеки месец",
         "GeolocationAPIServiceHasBeenSaved": "API услугата за геолокация е запазена.",
