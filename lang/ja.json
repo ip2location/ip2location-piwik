@@ -13,6 +13,7 @@
         "DownloadBinDatabase": "BIN データベースのダウンロード",
         "DownloadToken": "ダウンロードトークン",
         "DownloadTokenDescription": "ダウンロード トークンは、%1$sIP2Location LITE%2$s または %3$sIP2Location Commercial%4$s Web サイトにログインした後、「ダウンロード セクション」で取得できます。",
+        "DownloadTokenIsRemoved": "ダウンロードトークンは削除されました。",
         "GeolocationAPIService": "IP2Location.io 地理位置情報 API サービス",
         "GeolocationAPIServiceDescription": "無料の API キーを取得するには、%1$shttps://www.ip2location.io/%2$s で登録してください。毎月 50,000 件の無料クエリ",
         "GeolocationAPIServiceHasBeenSaved": "Geolocation API サービスが保存されました。",
