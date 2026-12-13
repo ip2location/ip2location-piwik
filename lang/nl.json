@@ -13,6 +13,7 @@
         "DownloadBinDatabase": "BIN-database downloaden",
         "DownloadToken": "Token downloaden",
         "DownloadTokenDescription": "U kunt uw downloadtoken verkrijgen bij \"Downloadsectie\" nadat u zich heeft aangemeld bij de website %1$sIP2Location LITE%2$s of %3$sIP2Location Commercial%4$s.",
+        "DownloadTokenIsRemoved": "Downloadtoken is verwijderd.",
         "GeolocationAPIService": "IP2Location.io Geolocatie API-service",
         "GeolocationAPIServiceDescription": "Registreer u om een ​​gratis API-sleutel te krijgen op %1$shttps://www.ip2location.io/%2$s. Elke maand 50.000 gratis zoekopdrachten",
         "GeolocationAPIServiceHasBeenSaved": "Geolocatie-API-service is opgeslagen.",
