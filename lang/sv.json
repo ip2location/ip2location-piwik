@@ -13,6 +13,7 @@
         "DownloadBinDatabase": "Ladda ner BIN Database",
         "DownloadToken": "Ladda ner Token",
         "DownloadTokenDescription": "Du kan hämta din nedladdningstoken på \"Download Section\" efter inloggning på %1$sIP2Location LITE%2$s eller %3$sIP2Location Commercial%4$s webbplats.",
+        "DownloadTokenIsRemoved": "Nedladdningstoken har tagits bort.",
         "GeolocationAPIService": "IP2Location.io Geolocation API-tjänst",
         "GeolocationAPIServiceDescription": "Registrera dig för att få gratis API-nyckel på %1$shttps://www.ip2location.io/%2$s. 50 000 gratis frågor varje månad",
         "GeolocationAPIServiceHasBeenSaved": "Geolocation API-tjänst har sparats.",

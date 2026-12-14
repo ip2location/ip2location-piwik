@@ -13,6 +13,7 @@
         "DownloadBinDatabase": "Baixe o banco de dados BIN",
         "DownloadToken": "Baixar token",
         "DownloadTokenDescription": "Você pode obter seu token de download na \"Seção de download\" após fazer login no site %1$sIP2Location LITE%2$s ou %3$sIP2Location Commercial%4$s.",
+        "DownloadTokenIsRemoved": "O token de download foi removido.",
         "GeolocationAPIService": "Serviço API de geolocalização IP2Location.io",
         "GeolocationAPIServiceDescription": "Registre-se para obter uma chave de API gratuita em %1$shttps://www.ip2location.io/%2$s. 50.000 consultas gratuitas todos os meses",
         "GeolocationAPIServiceHasBeenSaved": "O serviço API de geolocalização foi salvo.",
