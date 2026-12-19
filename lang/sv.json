@@ -17,6 +17,7 @@
         "GeolocationAPIService": "IP2Location.io Geolocation API-tjänst",
         "GeolocationAPIServiceDescription": "Registrera dig för att få gratis API-nyckel på %1$shttps://www.ip2location.io/%2$s. 50 000 gratis frågor varje månad",
         "GeolocationAPIServiceHasBeenSaved": "Geolocation API-tjänst har sparats.",
+        "IP2Location": "IP2Location",
         "IP2LocationBINDatabase": "IP2Location BIN-databas",
         "IP2LocationBINDatabaseDescription": "Registrera dig för att ladda ner gratis databas på %1$shttps://lite.ip2location.com/%2$s.",
         "IP2LocationBINDatabaseDescriptionCommercial": "Kommersiell databas med hög noggrannhet tillgänglig på %1$shttps://www.ip2location.com/%2$s.",
