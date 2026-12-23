@@ -28,7 +28,7 @@
         "InvalidDownloadToken": "Ungültiges Download-Token.",
         "LastScheduledTaskDate": "Datum der letzten geplanten Aufgabe",
         "LocationProviderDescription": "Dieser Standortanbieter verwendet die BIN-Datenbank %1$sIP2Location%2$s oder den Geolocation-API-Dienst %3$sIP2Location.io%4$s für die Geolocation-Suche.",
-        "LocationProviderInstallDocs": "Bitte gehen Sie zu %1$sSystem &#8594; IP2Location%2$s, um diesen Standortanbieter zu konfigurieren.",
+        "LocationProviderInstallDocs": "Bitte gehen Sie zu %1$sSystem → IP2Location%2$s, um diesen Standortanbieter zu konfigurieren.",
         "LookupMode": "Abfrage Modus",
         "LookupModeHasBeenSaved": "Der Suchmodus wurde gespeichert.",
         "LookupModeWarning": "Bitte wählen Sie einen der Suchmodi aus, um zu beginnen.",
