@@ -13,6 +13,7 @@
         "DownloadBinDatabase": "Deskargatu BIN datu-basea",
         "DownloadToken": "Deskargatu Tokena",
         "DownloadTokenDescription": "Deskargatzeko tokena \"Deskargatu atalean\" eskura dezakezu %1$sIP2Location LITE%2$s edo %3$sIP2Location Commercial%4$s webgunean saioa hasi ondoren.",
+        "DownloadTokenIsRemoved": "Deskarga-tokena kendu da.",
         "GeolocationAPIService": "IP2Location.io Geolocation API Zerbitzua",
         "GeolocationAPIServiceDescription": "Erregistratu doako API gakoa lortzeko %1$shttps://www.ip2location.io/%2$s helbidean. 50.000 doako kontsulta hilero",
         "GeolocationAPIServiceHasBeenSaved": "Geolokalizazio API zerbitzua gorde da.",
