@@ -13,6 +13,7 @@
         "DownloadBinDatabase": "Descarrega la base de dades BIN",
         "DownloadToken": "Descarrega Token",
         "DownloadTokenDescription": "Podeu obtenir el vostre testimoni de descàrrega a la \"Secció de descàrrega\" després d'iniciar sessió al lloc web %1$sIP2Location LITE%2$s o %3$sIP2Location Commercial%4$s.",
+        "DownloadTokenIsRemoved": "S'ha eliminat el testimoni de descàrrega.",
         "GeolocationAPIService": "Servei d'API de geolocalització IP2Location.io",
         "GeolocationAPIServiceDescription": "Registra't per obtenir una clau API gratuïta a %1$shttps://www.ip2location.io/%2$s. 50.000 consultes gratuïtes cada mes",
         "GeolocationAPIServiceHasBeenSaved": "El servei d'API de geolocalització s'ha desat.",
